@@ -1,0 +1,10 @@
+#include<stdio.h>
+#include<math.h>
+int main()
+{
+double principle=6000,rate=7,time=4;
+double amount=principle*((pow((1+rate/100),time)));
+double CI=amount-principle;
+printf("The compound intrest %1f", CI);
+return 0;
+}
